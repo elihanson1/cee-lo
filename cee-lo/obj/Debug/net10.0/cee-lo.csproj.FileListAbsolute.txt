@@ -1,0 +1,15 @@
+/Users/eli/Projects/cee-lo/cee-lo/bin/Debug/net10.0/cee-lo
+/Users/eli/Projects/cee-lo/cee-lo/bin/Debug/net10.0/cee-lo.deps.json
+/Users/eli/Projects/cee-lo/cee-lo/bin/Debug/net10.0/cee-lo.runtimeconfig.json
+/Users/eli/Projects/cee-lo/cee-lo/bin/Debug/net10.0/cee-lo.dll
+/Users/eli/Projects/cee-lo/cee-lo/bin/Debug/net10.0/cee-lo.pdb
+/Users/eli/Projects/cee-lo/cee-lo/obj/Debug/net10.0/cee-lo.GeneratedMSBuildEditorConfig.editorconfig
+/Users/eli/Projects/cee-lo/cee-lo/obj/Debug/net10.0/cee-lo.AssemblyInfoInputs.cache
+/Users/eli/Projects/cee-lo/cee-lo/obj/Debug/net10.0/cee-lo.AssemblyInfo.cs
+/Users/eli/Projects/cee-lo/cee-lo/obj/Debug/net10.0/cee-lo.csproj.CoreCompileInputs.cache
+/Users/eli/Projects/cee-lo/cee-lo/obj/Debug/net10.0/cee-lo.sourcelink.json
+/Users/eli/Projects/cee-lo/cee-lo/obj/Debug/net10.0/cee-lo.dll
+/Users/eli/Projects/cee-lo/cee-lo/obj/Debug/net10.0/refint/cee-lo.dll
+/Users/eli/Projects/cee-lo/cee-lo/obj/Debug/net10.0/cee-lo.pdb
+/Users/eli/Projects/cee-lo/cee-lo/obj/Debug/net10.0/cee-lo.genruntimeconfig.cache
+/Users/eli/Projects/cee-lo/cee-lo/obj/Debug/net10.0/ref/cee-lo.dll
